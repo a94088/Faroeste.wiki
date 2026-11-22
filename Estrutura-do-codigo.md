@@ -2,7 +2,7 @@
 
 ## Ficheiros
 
-main.py        # Menu principal
+- main.py        # Menu principal
 - funcoes.py     # Lógica das opções e leitura/escrita em JSON
 - dados.json     # Ficheiro gerado automaticamente (biblioteca e playlists)
 - .gitignore     # Ficheiros ignorados pelo Git (ex.: pycache)
