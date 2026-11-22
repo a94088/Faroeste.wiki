@@ -1,12 +1,12 @@
 # Estrutura do código
 
 ## Ficheiros
-Faroeste/
-├── main.py        # Menu principal
-├── funcoes.py     # Lógica das opções e leitura/escrita em JSON
-├── dados.json     # Ficheiro gerado automaticamente (biblioteca e playlists)
-├── .gitignore     # Ficheiros ignorados pelo Git (ex.: pycache)
-└── README.md      # Descrição do projeto
+Faroeste
+main.py        # Menu principal
+funcoes.py     # Lógica das opções e leitura/escrita em JSON
+dados.json     # Ficheiro gerado automaticamente (biblioteca e playlists)
+.gitignore     # Ficheiros ignorados pelo Git (ex.: pycache)
+README.md      # Descrição do projeto
 
 ## Formato dos dados
 Cada música é um dicionário:
